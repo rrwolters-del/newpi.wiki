@@ -35,3 +35,5 @@ wgwolters@NewPi:~ $ i2cdetect -y 1
 De weather-hat is nog niet verbonden dus geen resultaat.
 
 
+
+9. toegevoegd aan map /home/wgwolters/weather-station: de bestanden weather_station_byo.py en bme280_sensor.py.  voorzover ik weet de enige bestanden die voor de gemaakte hat nodig zijn.
