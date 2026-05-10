@@ -8,8 +8,21 @@ Welcome to the newpi wiki!
 5. git clone https://github.com/RaspberryPiFoundation/weather-station
 6. sudo apt install python3-pip -y
 7. sudo python3 -m pip install --break-system-packages RPi.bme280; geen gebruik makend van virtuele omgeving omdat de hele omgeving voor weerstation wordt gebruikt.
-8. via sudo raspi-config > interfaces > geactiveerd I2C interface
+8. sudo apt install i2c-tools -y
 
-i2cdetect niet actief
+resultaat:
+
+wgwolters@NewPi:~ $ i2cdetect -y 1
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:                         -- -- -- -- -- -- -- -- 
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+70: -- -- -- -- -- -- -- --   
+
+De weather-hat is nog niet verbonden dus geen resultaat.
 
 
