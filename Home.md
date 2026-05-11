@@ -41,8 +41,11 @@ De weather-hat is nog niet verbonden dus geen resultaat.
 
 10. toegevoegd aan /boot/firmware/config.txt:
 [all]
+
 dtoverlay=disable-bt
+
 **enable_uart=1**
+
 "/boot/firmware/config.txt" 53 lines, 1281 bytes written
 
 
